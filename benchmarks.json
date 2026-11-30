@@ -1,0 +1,149 @@
+{
+  "year": 2026,
+  "results": [
+    {
+      "file": "01.py",
+      "day": 1,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "02.py",
+      "day": 2,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "03.py",
+      "day": 3,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "04.py",
+      "day": 4,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "05.py",
+      "day": 5,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "06.py",
+      "day": 6,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "07.py",
+      "day": 7,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "08.py",
+      "day": 8,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "09.py",
+      "day": 9,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "10.py",
+      "day": 10,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "11.py",
+      "day": 11,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    },
+    {
+      "file": "12.py",
+      "day": 12,
+      "variant": "",
+      "status": "locked",
+      "part1": 0.0,
+      "part2": 0.0,
+      "error": null,
+      "measured": "",
+      "python": "",
+      "platform": ""
+    }
+  ]
+}
