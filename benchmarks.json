@@ -5,13 +5,13 @@
       "file": "01.py",
       "day": 1,
       "variant": "",
-      "status": "locked",
-      "part1": 0.0,
-      "part2": 0.0,
+      "status": "ok",
+      "part1": 0.00011,
+      "part2": 0.00012,
       "error": null,
-      "measured": "",
-      "python": "",
-      "platform": ""
+      "measured": "2026-12-01",
+      "python": "3.15.2",
+      "platform": "macOS arm64"
     },
     {
       "file": "02.py",

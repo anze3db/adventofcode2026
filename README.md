@@ -5,7 +5,7 @@
 <!-- BENCHMARK_RESULTS_START -->
 | Day | Stars | Part 1 | Part 2 | Total | Solution |
 |----:|:-----:|-------:|-------:|------:|:---------|
-| 01 | 🕑 | - | - | - | [01.py](01.py) |
+| 01 | ⭐⭐ | 0.11ms 🟢 | 0.12ms 🟢 | 0.23ms 🟢 | [01.py](01.py) |
 | 02 | 🕑 | - | - | - | [02.py](02.py) |
 | 03 | 🕑 | - | - | - | [03.py](03.py) |
 | 04 | 🕑 | - | - | - | [04.py](04.py) |
@@ -17,7 +17,9 @@
 | 10 | 🕑 | - | - | - | [10.py](10.py) |
 | 11 | 🕑 | - | - | - | [11.py](11.py) |
 | 12 | 🕑 | - | - | - | [12.py](12.py) |
-| **Total** | **0** ⭐ | - | - | - | |
+| **Total** | **2** ⭐ | 0.11ms 🟢 | 0.12ms 🟢 | 0.23ms 🟢 | |
 
 Legend: 🟢 < 100ms · 🟡 100ms - 1s · 🔴 > 1s · ⭐ part solved · ✏️ no answer yet · 🕑 not unlocked yet · ❌ error · ⏰ timed out (> 5 min)
+
+Measured with Python 3.15.2 on macOS arm64, last run 2026-12-01.
 <!-- BENCHMARK_RESULTS_END -->
