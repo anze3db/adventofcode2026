@@ -5,7 +5,7 @@ Usage:
 uv run adventofcode run 02.py
 """
 
-from collections import defaultdict, deque
+from collections import defaultdict
 
 inp = """your input"""
 part1_asserts = [
