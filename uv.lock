@@ -4,7 +4,7 @@ requires-python = ">=3.15"
 
 [[package]]
 name = "adventofcode"
-version = "26.2"
+version = "26.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
@@ -13,9 +13,9 @@ dependencies = [
     { name = "requests" },
     { name = "rich" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c0/d8/8f4ce471e3b07b56e4f3976128a3a53dffba3ac13ecef64ce6e882c496d9/adventofcode-26.2.tar.gz", hash = "sha256:4df7e0b416b6041e561ea13f8192e79b9c05621b98fbbd9a72fbfd82748e6c18", size = 23289, upload-time = "2026-11-30T00:47:16.026Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/89/ea/498e95ff9cfe3e0825c29f3d5995c28db72345329de5e7934b92d3457917/adventofcode-26.4.tar.gz", hash = "sha256:0c538e1612429639a95c3b1810c6473eded8783a9d9e3aa3c4bc7de29cb706c2", size = 23426, upload-time = "2026-12-05T10:04:30.04Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/73/49/4c5cab4627ff89a58f32e79597b836c78c2b2d2ac4205fe644ddc14b3155/adventofcode-26.2-py3-none-any.whl", hash = "sha256:c3e361eaf1bf4d5458163bf534198a7df7edf5da7715ebd230de8d15d3620a22", size = 24933, upload-time = "2026-11-30T00:47:14.665Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/f0/1da6035c669d329b5fc3c3483b8fbc435ea3c515c29c84bd143bdeaa6422/adventofcode-26.4-py3-none-any.whl", hash = "sha256:23773ddf3808250dd192e1e767e454c75de0ef8725c9cd0050aba982de330298", size = 25099, upload-time = "2026-12-05T10:04:29.07Z" },
 ]
 
 [[package]]
