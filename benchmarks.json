@@ -9,7 +9,7 @@
       "part1": 0.0001,
       "part2": 0.00011,
       "error": null,
-      "measured": "2026-12-05",
+      "measured": "2026-12-06",
       "python": "3.15.2",
       "platform": "macOS arm64"
     },
@@ -21,7 +21,7 @@
       "part1": 3e-05,
       "part2": 0.0001,
       "error": null,
-      "measured": "2026-12-05",
+      "measured": "2026-12-06",
       "python": "3.15.2",
       "platform": "macOS arm64"
     },
@@ -30,10 +30,10 @@
       "day": 3,
       "variant": "",
       "status": "ok",
-      "part1": 0.01315,
-      "part2": 1.14,
+      "part1": 0.01299,
+      "part2": 1.15,
       "error": null,
-      "measured": "2026-12-05",
+      "measured": "2026-12-06",
       "python": "3.15.2",
       "platform": "macOS arm64"
     },
@@ -43,9 +43,9 @@
       "variant": "",
       "status": "ok",
       "part1": 0.00236,
-      "part2": 0.05031,
+      "part2": 0.05185,
       "error": null,
-      "measured": "2026-12-05",
+      "measured": "2026-12-06",
       "python": "3.15.2",
       "platform": "macOS arm64"
     },
@@ -57,7 +57,7 @@
       "part1": 2e-05,
       "part2": 0.00792,
       "error": null,
-      "measured": "2026-12-05",
+      "measured": "2026-12-06",
       "python": "3.15.2",
       "platform": "macOS arm64"
     },
@@ -65,13 +65,13 @@
       "file": "06.py",
       "day": 6,
       "variant": "",
-      "status": "locked",
-      "part1": 0.0,
-      "part2": 0.0,
+      "status": "ok",
+      "part1": 0.00185,
+      "part2": 0.00112,
       "error": null,
-      "measured": "",
-      "python": "",
-      "platform": ""
+      "measured": "2026-12-06",
+      "python": "3.15.2",
+      "platform": "macOS arm64"
     },
     {
       "file": "07.py",
