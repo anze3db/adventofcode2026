@@ -15,11 +15,11 @@
 | 08 | ⭐⭐ | 5777.14ns 🟢 | 0.01ms 🟢 | 0.02ms 🟢 | [08.py](08.py) |
 | 09 | 🕑 | - | - | - | [09.py](09.py) |
 | 10 | 🕑 | - | - | - | [10.py](10.py) |
-| 11 | 🕑 | - | - | - | [11.py](11.py) |
+| 11 | ⭐⭐ | 0.76ms 🟢 | 308.92ms 🟡 | 309.68ms 🟡 | [11.py](11.py) |
 | 12 | 🕑 | - | - | - | [12.py](12.py) |
-| **Total** | **16** ⭐ | 17.95ms 🟢 | 1.26s 🔴 | 1.27s 🔴 | |
+| **Total** | **18** ⭐ | 18.71ms 🟢 | 1.56s 🔴 | 1.58s 🔴 | |
 
 Legend: 🟢 < 100ms · 🟡 100ms - 1s · 🔴 > 1s · ⭐ part solved · ✏️ no answer yet · 🕑 not unlocked yet · ❌ error · ⏰ timed out (> 5 min)
 
-Measured with Python 3.15.2 on macOS arm64, last run 2026-12-08.
+Measured with Python 3.15.2 on macOS arm64, last run 2026-12-11.
 <!-- BENCHMARK_RESULTS_END -->
